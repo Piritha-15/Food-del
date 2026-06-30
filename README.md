@@ -1,167 +1,53 @@
-# 🚚 Food Ordering Web App (MERN Stack)
+# 🍽️ Food Delivery Web Application
 
-## ✨ Table of Contents
-- [Introduction](#introduction)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Screenshots](#screenshots)
-- [API Documentation](#api-documentation)
-- [Contributing](#contributing)
-- [Contact](#contact)
+## Overview
 
-## 📊 Introduction
-This is a full-stack food ordering web application built using the MERN stack (MongoDB, Express, React, Node.js). The application consists of a customer-facing app for ordering food and an admin app for managing orders, menu items, and more.
+Food Delivery Web Application is a full-stack MERN application that enables users to browse food items, place orders, and make secure online payments. The application also includes an admin dashboard for managing food items and customer orders.
 
-## 🚀 Features
-- User authentication and authorization
-- Browse food items
-- Add items to the cart and place orders
-- Stripe Payment Integration: Secure and reliable payment processing using Stripe.
-- Order tracking
-- Admin panel to manage menu items, orders
+## Tech Stack
 
-## 🛠️ Technologies Used
-- **Frontend:** React.js, React Context API, React Router
-- **Backend:** Node.js, Express.js
-- **Payment Gateway:** Stripe
-- **Database:** MongoDB
-- **Authentication:** JWT (JSON Web Tokens)
-- **Styling:** CSS
-
-## Installation
-### Prerequisites
+- React.js
 - Node.js
+- Express.js
 - MongoDB
+- JWT Authentication
+- Stripe Payment Gateway
 
-## 🚀 Run Locally — Step-by-step
+## Features
 
-Make sure you have Node.js (v20+ recommended) and npm installed.
+### Customer
+- User registration and login
+- Browse food items by category
+- Add and remove items from the cart
+- Place food orders
+- Secure online payment using Stripe
+- View order history and order status
 
-### Clone the Repository
-```sh
-git clone https://github.com/DulanjaliSenarathna/mern-food-delivery-app.git
-cd mern-food-delivery-app
+### Admin
+- Add, update, and delete food items
+- Manage customer orders
+- Update order status
+
+## Application Flow
+
+1. Users register or log in to the application.
+2. The home page displays available food items categorized for easy browsing.
+3. Users add desired items to their shopping cart.
+4. The cart calculates the total amount and proceeds to checkout.
+5. Orders are placed after successful payment through Stripe.
+6. Order details are stored in MongoDB and displayed in the user's order history.
+7. Administrators manage food items and update customer order statuses through the admin dashboard.
+
+## Project Structure
+
+```
+Food Delivery App
+├── frontend    # Customer application
+├── backend     # Express server and REST APIs
+├── admin       # Admin dashboard
+└── database    # MongoDB
 ```
 
-## Backend Setup
-Navigate to the backend directory:
+## Working
 
-```sh
-cd backend
-
-```
-Install dependencies:
-
-```sh
-npm install
-```
-
-Create a .env file in the backend directory and add the following:
-
-```sh
-JWT_SECRET = "random#secret"
-STRIPE_SECRET_KEY = "your_stripe_secret_key_here" 
-⚠️ Note: Do not commit your .env file. Create your own keys from Stripe Dashboard and use them locally.
-
-```
- 
-Start the backend server:
-
-```sh
-npm run server
-```
-## Frontend Setup
-Navigate to the frontend directory:
-
-```sh
-
-cd frontend
-```
-
-Install dependencies:
-```sh
-
-npm install
-```
-
-Start the frontend server:
-```sh
-
-npm run dev
-```
-
-## Admin App Setup
-
-Navigate to the admin directory:
-```sh
-
-cd admin
-```
-
-Install dependencies:
-
-```sh
-npm install
-```
-
-Start the admin app :
-```sh
-npm run dev
-```
-
-## Usage
-Access the customer-facing app at http://localhost:5173.
-Access the admin app at http://localhost:5174.
-Register as a new user or log in with existing credentials.
-Browse the menu, add items to the cart, and place an order.
-Pay using dummy visa card
-Use the admin panel to manage orders, menu items.
-
-## 📸 Screenshots
-# 🏠 Home : 
-![1](https://github.com/DulanjaliSenarathna/mern-food-delivery-app/assets/59603716/b3d604f0-ae0e-4e29-9b95-51f6327c3952)
-# 🔐 Login : 
-![2](https://github.com/DulanjaliSenarathna/mern-food-delivery-app/assets/59603716/0cb56d94-a715-48bd-9a7d-05c876a05b2c)
-# 🔐 Signup : 
-![3](https://github.com/DulanjaliSenarathna/mern-food-delivery-app/assets/59603716/f5dd216a-dc8d-4042-9a96-4884cdb17aef)
-# 🍔 Menu :
-![Capture2](https://github.com/DulanjaliSenarathna/mern-food-delivery-app/assets/59603716/22fc6a58-b713-4ab7-babb-cff5844e7c55)
-# 🍱 Menu Food :
-![Capture3](https://github.com/DulanjaliSenarathna/mern-food-delivery-app/assets/59603716/0f7fe1ab-8c29-4fa2-bdb2-7212994cdf80)
-# ℹ️ App Download : 
-![Capture4](https://github.com/DulanjaliSenarathna/mern-food-delivery-app/assets/59603716/f41881c6-e148-4215-9953-458bbe602007)
-# 🍱 Menu Food :
-![Capture5](https://github.com/DulanjaliSenarathna/mern-food-delivery-app/assets/59603716/34e366fa-8ee5-4f77-a5e0-d5d4ea294672)
-# 🛒 Cart : 
-![Capture6](https://github.com/DulanjaliSenarathna/mern-food-delivery-app/assets/59603716/1894f642-ea89-42de-ad74-de173c6c42aa)
-# 📞 Contact :
-![Capture7](https://github.com/DulanjaliSenarathna/mern-food-delivery-app/assets/59603716/1a94b8aa-aa4e-4991-9d45-f6548f793b47)
-# ❤️ Payment :
-![Capture8](https://github.com/DulanjaliSenarathna/mern-food-delivery-app/assets/59603716/c85e4c11-7ebf-4e45-8678-4000abde835d)
-
-## 📜 API Documentation
-The API endpoints for the backend can be documented using tools like Postman or Swagger. Include endpoints for user authentication, menu items, orders, and more.
-
-## 🤝 Contributing
-Contributions are welcome! Please fork the repository and create a pull request with your changes. Make sure to follow the code style and include relevant tests.
-
-👨‍💻 Contributors
-
-[Dulanjali Senarathna](https://github.com/DulanjaliSenarathna)
- — Project Owner
-
-[prem2621](https://github.com/prem2621)
- — Bug fixes, secure env handling, image display improvement
-
-## 📫 Contact
-For any questions or suggestions, feel free to contact me.
-
-Happy coding!
-
-Feel free to customize this template according to your specific project details and requirements.
-
-
-
-
+The frontend communicates with the backend through REST APIs. The backend handles authentication, food management, cart operations, payment processing, and order management. MongoDB stores user, food, cart, and order data, while JWT secures authenticated routes. Stripe is integrated to process online payments securely.
